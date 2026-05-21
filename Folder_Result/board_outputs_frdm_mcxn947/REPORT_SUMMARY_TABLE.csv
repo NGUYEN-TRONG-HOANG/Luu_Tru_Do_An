@@ -1,0 +1,17 @@
+Item,Value
+Images,1000
+Input tensor,"[1,128,160,3] int8, 61440 bytes"
+Output tensor,"[1,16,20,8] int8, 2560 bytes"
+Board OK images,1000
+TensorArena used,192564 bytes
+Mean NPU invoke,32.442 ms
+NPU invoke FPS,30.82 FPS
+Raw valid pairs,1000
+Mean raw INT8 abs diff,1.1645
+Reference AP50,0.2304
+Board AP50,0.2315
+Delta AP50,0.0011
+Best board conf,0.35
+Best board Precision,0.3430
+Best board Recall,0.3792
+Best board F1,0.3602

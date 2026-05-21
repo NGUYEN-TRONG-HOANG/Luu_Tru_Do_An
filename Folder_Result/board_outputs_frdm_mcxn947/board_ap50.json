@@ -1,0 +1,7 @@
+{
+  "ap50": 0.2315253426893119,
+  "num_predictions": 19866,
+  "total_gt": 1527,
+  "nms_iou_thresh": 0.45,
+  "match_iou_thresh": 0.5
+}

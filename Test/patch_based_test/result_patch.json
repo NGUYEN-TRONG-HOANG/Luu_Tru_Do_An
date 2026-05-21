@@ -1,0 +1,24 @@
+{
+  "image": "test.jpg",
+  "prefix": "prefix_patch_model_66x82_int8.tflite",
+  "suffix": "suffix_model_stem_64x80_int8.tflite",
+  "conf": 0.6,
+  "nms": 0.45,
+  "split_patch": {
+    "detections": [
+      {
+        "cell": [
+          7,
+          9
+        ],
+        "score": 0.7322549223899841,
+        "box_xyxy_norm": [
+          0.35858754366636275,
+          0.23977549001574516,
+          0.5820434048771859,
+          0.7158391885459423
+        ]
+      }
+    ]
+  }
+}

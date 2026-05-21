@@ -1,0 +1,6 @@
+python run_mcx_fastestdet_tflite.py \
+--model mcx_fastestdet_person_160x128_int8.tflite \
+--webcam \
+--camera-id 0 \
+--conf 0.6 \
+--nms 0.45

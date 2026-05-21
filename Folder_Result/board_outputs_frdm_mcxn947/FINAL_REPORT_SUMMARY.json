@@ -1,0 +1,61 @@
+{
+  "dataset": {
+    "num_images": 1000,
+    "num_positive_images": 800,
+    "num_negative_images": 200,
+    "total_gt_boxes": 1527
+  },
+  "model_io": {
+    "input_shape": [
+      1,
+      128,
+      160,
+      3
+    ],
+    "input_bytes": 61440,
+    "output_shape": [
+      1,
+      16,
+      20,
+      8
+    ],
+    "output_bytes": 2560
+  },
+  "runtime_board": {
+    "ok_images": 1000,
+    "invoke_ms_mean": 32.44201700000001,
+    "invoke_ms_min": 32.44,
+    "invoke_ms_max": 33.441,
+    "invoke_fps_mean": 30.82422403021365,
+    "arena_used_bytes": 192564
+  },
+  "raw_output_compare": {
+    "valid_pairs": 1000,
+    "exact_crc_match": 0,
+    "mean_max_abs_diff": 10.803,
+    "mean_mean_abs_diff": 1.164503515625,
+    "mean_obj_max_abs_diff": 10.791,
+    "mean_obj_mean_abs_diff": 2.346084375
+  },
+  "best_ref_f1": {
+    "conf_thresh": 0.35,
+    "precision": 0.3393375944218477,
+    "recall": 0.3824492468893254,
+    "f1": 0.3596059113300492,
+    "fppi": 1.137,
+    "count_mae": 1.25
+  },
+  "best_board_f1": {
+    "conf_thresh": 0.35,
+    "precision": 0.34300947867298576,
+    "recall": 0.3791748526522593,
+    "f1": 0.3601866251944012,
+    "fppi": 1.109,
+    "count_mae": 1.267
+  },
+  "ap50": {
+    "reference_ap50": 0.2304479905877009,
+    "board_ap50": 0.2315253426893119,
+    "delta_ap50": 0.001077352101611001
+  }
+}

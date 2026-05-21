@@ -1,0 +1,37 @@
+{
+  "port": "COM15",
+  "baud": 115200,
+  "eval_root": "D:\\Lưu trữ đồ án\\Folder_Result\\voc_person_eval_1000_easy_medium_160x128",
+  "num_selected_images": 1000,
+  "max_images_arg": 0,
+  "start_index_arg": 0,
+  "input_shape": [
+    1,
+    128,
+    160,
+    3
+  ],
+  "input_dtype": "int8",
+  "input_bytes": 61440,
+  "output_shape": [
+    1,
+    16,
+    20,
+    8
+  ],
+  "output_dtype": "int8",
+  "output_bytes": 2560,
+  "protocol": {
+    "request": "<IIII: magic, image_id, input_len, input_crc32",
+    "ack": "<II: magic, status",
+    "response": "<IIIIIII: magic, image_id, status, invoke_us, output_len, output_crc32, arena_used",
+    "req_magic": "0x3158434D",
+    "ack_magic": "0x4B43414D",
+    "rsp_magic": "0x5258434D"
+  },
+  "created_at": "2026-05-17 23:33:10",
+  "elapsed_sec": 74.19639992713928,
+  "num_completed_records": 1000,
+  "num_ok": 1000,
+  "num_failed": 0
+}

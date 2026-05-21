@@ -1,0 +1,58 @@
+{
+  "name": "voc_person_eval_1000_easy_medium_160x128",
+  "source_dataset": "voc2007_2012_person_yolo",
+  "source_dataset_zip": "/content/drive/MyDrive/mcx_datasets/voc2007_2012_person_yolo.zip",
+  "source_split": "val",
+  "num_images": 1000,
+  "num_positive_images": 800,
+  "num_negative_images": 200,
+  "total_gt_boxes": 1527,
+  "classes": [
+    "person"
+  ],
+  "class_to_id": {
+    "person": 0
+  },
+  "label_format": "YOLO txt: class_id cx cy w h normalized",
+  "selection_policy": {
+    "target_total": 1000,
+    "target_positive": 800,
+    "target_negative": 200,
+    "difficulty": "easy/medium person boxes from VOC val split",
+    "min_eval_box_w_px_after_resize_160x128": 8.0,
+    "min_eval_box_h_px_after_resize_160x128": 20.0,
+    "max_person_per_image": 6,
+    "negative_images_kept": true,
+    "random_seed": 252004
+  },
+  "model_input": {
+    "input_h": 128,
+    "input_w": 160,
+    "channels": 3,
+    "layout": "NHWC",
+    "resize": "direct stretch resize to 160x128, no letterbox",
+    "color_order": "BGR",
+    "dtype": "int8",
+    "input_scale": 1.0,
+    "input_zero_point": 0,
+    "preprocess": "cv2.imread BGR -> resize(160,128) -> int8(pixel - 128)",
+    "bin_size_bytes": 61440
+  },
+  "expected_model_output": {
+    "shape": [
+      1,
+      16,
+      20,
+      8
+    ],
+    "dtype": "int8",
+    "target_channels_used_for_decode": 6,
+    "note": "Use first 6 channels for decode; ignore channel 6 and 7."
+  },
+  "recommended_eval": {
+    "conf_threshold_start": 0.35,
+    "nms_iou_threshold_start": 0.45,
+    "match_iou_threshold": 0.5,
+    "max_det": 20
+  }
+}

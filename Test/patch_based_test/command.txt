@@ -1,0 +1,8 @@
+python run_patch_tflite_camera.py --prefix prefix_patch_model_66x82_int8.tflite --suffix suffix_model_stem_64x80_int8.tflite --camera 0 --conf 0.45 --mirror
+
+Infer FPS: preprocess + 4×prefix + stitch + suffix + decode
+E2E FPS  : camera read + inference + draw + display
+
+
+
+python run_patch_tflite.py --prefix prefix_patch_model_66x82_int8.tflite --suffix suffix_model_stem_64x80_int8.tflite --image test.jpg --out result_patch.jpg --conf 0.6

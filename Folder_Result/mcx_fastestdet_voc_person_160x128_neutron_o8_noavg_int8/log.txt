@@ -1,0 +1,124 @@
+Microsoft Windows [Version 10.0.26200.8246]
+(c) Microsoft Corporation. All rights reserved.
+
+D:\Lưu trữ đồ án\Tool\eiq-neutron-sdk-windows-3.0.1\bin>neutron-converter.exe --dump-header-file-output --dump-header-file-input --target mcxn94x --input mcx_fastestdet_person_160x128_neutronfriendly_int8.tflite --output mcx_fastestdet_person_160x128_neutronfriendly_int8_npu.tflite
+Converting model with the following options:
+  Input  = mcx_fastestdet_person_160x128_neutronfriendly_int8.tflite
+  Output = mcx_fastestdet_person_160x128_neutronfriendly_int8_npu.tflite
+  Target = mcxn94x
+
+========================================================================================================================
+Statistics for NeutronGraph "subgraph_044":
+  Operators:
+    Number of Neutron operators = 17
+    Number of builtin operators = 25
+  Memory:
+    Inputs        = 61,440 (bytes)
+    Microcode     = 2,624 (bytes)
+    Weights       = 53,092 (bytes)
+    Kernels       = 0 (bytes)
+    Outputs       = 92,160 (bytes)
+    Scratch       = 128,000 (bytes) (Allocation efficiency: 1)
+    Total data    = 281,600 (bytes) (Inputs + Outputs + Scratch)
+    Total weights = 55,716 (bytes) (Microcode + Weights + Kernels)
+    Total size    = 337,316 (bytes) (All)
+  Latency:
+    Cycle estimation   = 1,740,703 (cycles)
+    Latency estimation = inf (ms) (@ 0.000 MHz)
+========================================================================================================================
+Statistics for NeutronGraph "subgraph_045":
+  Operators:
+    Number of Neutron operators = 26
+    Number of builtin operators = 33
+  Memory:
+    Inputs        = 57,600 (bytes)
+    Microcode     = 3,488 (bytes)
+    Weights       = 87,860 (bytes)
+    Kernels       = 0 (bytes)
+    Outputs       = 2,560 (bytes)
+    Scratch       = 115,200 (bytes) (Allocation efficiency: 1)
+    Total data    = 175,360 (bytes) (Inputs + Outputs + Scratch)
+    Total weights = 91,348 (bytes) (Microcode + Weights + Kernels)
+    Total size    = 266,708 (bytes) (All)
+  Latency:
+    Cycle estimation   = 2,697,854 (cycles)
+    Latency estimation = inf (ms) (@ 0.000 MHz)
+========================================================================================================================
+Overall statistics for graph "main":
+  Operators:
+    Number of operators after import    = 44
+    Number of operators after optimize  = 60
+    Number of operators after extract   = 4
+      Number of Neutron graphs          = 2
+      Number of operators total         = 60
+      Number of operators converted     = 58
+      Number of operators NOT converted = 2
+    Operator conversion ratio           = 58 / 60 = 0.966667
+    Operators converted                 = 0,1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,
+  Memory:
+    Total data    = 281,600 (bytes) (Inputs + Outputs + Intermediate Variable Tensors)
+    Total weights = 147,152 (bytes) (Weights)
+    Total size    = 428,752 (bytes) (All)
+  Latency:
+    Cycle estimation   = 4,438,557 (cycles) (NPU only)
+    Latency estimation = inf (ms) (@ 0.000 MHz) (NPU only)
+========================================================================================================================
+Conversion time:
+  Optimization = 0.024161 (seconds)
+  Extraction   = 0.0105721 (seconds)
+  Generation   = 0.0111299 (seconds)
+  Total        = 0.045863 (seconds)
+========================================================================================================================
+
+D:\Lưu trữ đồ án\Tool\eiq-neutron-sdk-windows-3.0.1\bin>neutron-converter.exe --dump-header-file-output --dump-header-file-input --target mcxn94x --input mcx_fastestdet_voc_person_160x128_neutron_o8_noavg_int8.tflite --output mcx_fastestdet_voc_person_160x128_neutron_o8_noavg_int8_npu.tflite
+Converting model with the following options:
+  Input  = mcx_fastestdet_voc_person_160x128_neutron_o8_noavg_int8.tflite
+  Output = mcx_fastestdet_voc_person_160x128_neutron_o8_noavg_int8_npu.tflite
+  Target = mcxn94x
+
+========================================================================================================================
+Statistics for NeutronGraph "subgraph_044":
+  Operators:
+    Number of Neutron operators = 43
+    Number of builtin operators = 59
+  Memory:
+    Inputs        = 61,440 (bytes)
+    Microcode     = 5,896 (bytes)
+    Weights       = 161,832 (bytes)
+    Kernels       = 0 (bytes)
+    Outputs       = 2,560 (bytes)
+    Scratch       = 128,000 (bytes) (Allocation efficiency: 1)
+    Total data    = 192,000 (bytes) (Inputs + Outputs + Scratch)
+    Total weights = 167,728 (bytes) (Microcode + Weights + Kernels)
+    Total size    = 359,728 (bytes) (All)
+  Latency:
+    Cycle estimation   = 4,847,619 (cycles)
+    Latency estimation = inf (ms) (@ 0.000 MHz)
+========================================================================================================================
+Overall statistics for graph "main":
+  Operators:
+    Number of operators after import    = 43
+    Number of operators after optimize  = 59
+    Number of operators after extract   = 1
+      Number of Neutron graphs          = 1
+      Number of operators total         = 59
+      Number of operators converted     = 59
+      Number of operators NOT converted = 0
+    Operator conversion ratio           = 59 / 59 = 1
+    Operators converted                 = 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,
+  Memory:
+    Total data    = 192,000 (bytes) (Inputs + Outputs + Intermediate Variable Tensors)
+    Total weights = 167,760 (bytes) (Weights)
+    Total size    = 359,760 (bytes) (All)
+  Latency:
+    Cycle estimation   = 4,847,619 (cycles) (NPU only)
+    Latency estimation = inf (ms) (@ 0.000 MHz) (NPU only)
+========================================================================================================================
+Conversion time:
+  Optimization = 0.0473806 (seconds)
+  Extraction   = 0.0126701 (seconds)
+  Generation   = 0.0145496 (seconds)
+  Total        = 0.0746003 (seconds)
+========================================================================================================================
+
+D:\Lưu trữ đồ án\Tool\eiq-neutron-sdk-windows-3.0.1\bin>

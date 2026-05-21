@@ -1,0 +1,6 @@
+1. Patch-Based inference: lấy thêm ảnh của những slice trước, để cuối cùng ghép vào sẽ có được feature toàn cục. Đánh giá model bình thường với model theo phương pháp này trên máy tính (McuNet Ver2).
+
+2. Tìm các mạng, kiến trúc chuyên xử lý stream tiny Milnet (chuyên xử lý video theo realtime)
+=> Không lưu ảnh trên bộ đệm quá lớn => Tăng được chất lượng ảnh Input.
+
+3. Roliing line in buffer.

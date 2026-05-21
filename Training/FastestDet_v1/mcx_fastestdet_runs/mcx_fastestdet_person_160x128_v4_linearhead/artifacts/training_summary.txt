@@ -1,0 +1,11 @@
+run_name: mcx_fastestdet_person_160x128_v4_linearhead
+dataset: coco2017_person_80pos_20neg_yolo
+input: 160x128
+grid: 20x16
+best_epoch: 28
+best_val_total: 0.9582403898239136
+best_weights: /content/drive/MyDrive/mcx_fastestdet_runs/mcx_fastestdet_person_160x128_v4_linearhead/artifacts/best.weights.h5
+last_weights: /content/drive/MyDrive/mcx_fastestdet_runs/mcx_fastestdet_person_160x128_v4_linearhead/artifacts/last.weights.h5
+tflite_path: /content/drive/MyDrive/mcx_fastestdet_runs/mcx_fastestdet_person_160x128_v4_linearhead/artifacts/mcx_fastestdet_person_160x128_int8.tflite
+saved_model_dir: /content/drive/MyDrive/mcx_fastestdet_runs/mcx_fastestdet_person_160x128_v4_linearhead/artifacts/saved_model
+time: 2026-04-14 05:26:16.915498
