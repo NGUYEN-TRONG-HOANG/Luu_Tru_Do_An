@@ -1,0 +1,50 @@
+C:\Users\nth25\Downloads\eiq-neutron-sdk-windows-3.1.1\bin>neutron-converter.exe --dump-header-file-output --dump-header-file-input --target mcxn94x --input full_model.tflite --output full_model_npu.tflite
+Converting model with the following options:
+  Input  = full_model.tflite
+  Output = full_model_npu.tflite
+  Target = mcxn94x
+
+========================================================================================================================
+Statistics for NeutronGraph "subgraph_046":
+  Operators:
+    Number of Neutron operators = 45
+    Number of builtin operators = 92
+  Memory:
+    Inputs        = 61,440 (bytes)
+    Microcode     = 6,552 (bytes)Cho 
+    Weights       = 161,856 (bytes)
+    Kernels       = 0 (bytes)
+    Outputs       = 2,560 (bytes)
+    Scratch       = 134,400 (bytes) (Allocation efficiency: 1)
+    Total data    = 289,280 (bytes) (Inputs + Outputs + Scratch)
+    Total weights = 168,408 (bytes) (Microcode + Weights + Kernels)
+    Total size    = 457,688 (bytes) (All)
+  Latency:
+    Cycle estimation   = 4,870,713 (cycles)
+    Latency estimation = inf (ms) (@ 0.000 MHz)
+========================================================================================================================
+Overall statistics for graph "main":
+  Operators:
+    Number of operators after import    = 43
+    Number of operators after optimize  = 92
+    Number of operators after extract   = 1
+      Number of Neutron graphs          = 1
+      Number of operators total         = 92
+      Number of operators converted     = 92
+      Number of operators NOT converted = 0
+    Operator conversion ratio           = 92 / 92 = 1
+    Operators converted                 = 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,
+  Memory:
+    Total data    = 289,280 (bytes) (Inputs + Outputs + Intermediate Variable Tensors)
+    Total weights = 168,432 (bytes) (Weights)
+    Total size    = 457,688 (bytes) (All)
+  Latency:
+    Cycle estimation   = 4,870,713 (cycles) (NPU only)
+    Latency estimation = inf (ms) (@ 0.000 MHz) (NPU only)
+========================================================================================================================
+Conversion time:
+  Optimization = 0.0248597 (seconds)
+  Extraction   = 0.0102001 (seconds)
+  Generation   = 0.0157316 (seconds)
+  Total        = 0.0507914 (seconds)
+========================================================================================================================

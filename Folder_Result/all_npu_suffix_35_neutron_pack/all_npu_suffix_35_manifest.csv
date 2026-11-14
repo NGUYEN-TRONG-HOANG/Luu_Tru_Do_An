@@ -1,0 +1,36 @@
+order,source_kind,model_id,input,output,input_tflite,output_npu_tflite,log_file,note
+0,final_safe_nonadd,G00_s21_to_p1,s21,p1,G00_s21_to_p1_int8.tflite,G00_s21_to_p1_int8_npu.tflite,G00_s21_to_p1_int8_neutron.log,final-safe NPU block/group
+1,final_safe_nonadd,seg01_s21_to_s30dw,s21,s30dw,seg01_s21_to_s30dw_int8.tflite,seg01_s21_to_s30dw_int8_npu.tflite,seg01_s21_to_s30dw_int8_neutron.log,final-safe NPU block/group
+2,final_safe_nonadd,seg02_s30dw_to_s30,s30dw,s30,seg02_s30dw_to_s30_int8.tflite,seg02_s30dw_to_s30_int8_npu.tflite,seg02_s30dw_to_s30_int8_neutron.log,final-safe NPU block/group
+3,final_safe_nonadd,seg03_s30_to_s31dw,s30,s31dw,seg03_s30_to_s31dw_int8.tflite,seg03_s30_to_s31dw_int8_npu.tflite,seg03_s30_to_s31dw_int8_neutron.log,final-safe NPU block/group
+4,final_safe_nonadd,seg04_s31dw_to_s31,s31dw,s31,seg04_s31dw_to_s31_int8.tflite,seg04_s31dw_to_s31_int8_npu.tflite,seg04_s31dw_to_s31_int8_neutron.log,final-safe NPU block/group
+5,final_safe_nonadd,seg05_s31_to_s32dw,s31,s32dw,seg05_s31_to_s32dw_int8.tflite,seg05_s31_to_s32dw_int8_npu.tflite,seg05_s31_to_s32dw_int8_neutron.log,final-safe NPU block/group
+6,final_safe_nonadd,seg06_s32dw_to_s32,s32dw,s32,seg06_s32dw_to_s32_int8.tflite,seg06_s32dw_to_s32_int8_npu.tflite,seg06_s32dw_to_s32_int8_neutron.log,final-safe NPU block/group
+7,final_safe_nonadd,G02_s32_to_p2,s32,p2,G02_s32_to_p2_int8.tflite,G02_s32_to_p2_int8_npu.tflite,G02_s32_to_p2_int8_neutron.log,final-safe NPU block/group
+8,add_previously_cpu,A13_p1_p2_to_add12,"p1,p2",add12,A13_p1_p2_to_add12_int8.tflite,A13_p1_p2_to_add12_int8_npu.tflite,A13_p1_p2_to_add12_int8_neutron.log,"previous CPU ADD12, now NPU"
+9,final_safe_nonadd,seg08_s32_to_s40dw,s32,s40dw,seg08_s32_to_s40dw_int8.tflite,seg08_s32_to_s40dw_int8_npu.tflite,seg08_s32_to_s40dw_int8_neutron.log,final-safe NPU block/group
+10,final_safe_nonadd,seg09_s40dw_to_s40,s40dw,s40,seg09_s40dw_to_s40_int8.tflite,seg09_s40dw_to_s40_int8_npu.tflite,seg09_s40dw_to_s40_int8_neutron.log,final-safe NPU block/group
+11,final_safe_nonadd,seg10_s40_to_s41dw,s40,s41dw,seg10_s40_to_s41dw_int8.tflite,seg10_s40_to_s41dw_int8_npu.tflite,seg10_s40_to_s41dw_int8_neutron.log,final-safe NPU block/group
+12,final_safe_nonadd,seg11_s41dw_to_s41,s41dw,s41,seg11_s41dw_to_s41_int8.tflite,seg11_s41dw_to_s41_int8_npu.tflite,seg11_s41dw_to_s41_int8_neutron.log,final-safe NPU block/group
+13,final_safe_nonadd,G04_s41_to_p3,s41,p3,G04_s41_to_p3_int8.tflite,G04_s41_to_p3_int8_npu.tflite,G04_s41_to_p3_int8_neutron.log,final-safe NPU block/group
+14,add_previously_cpu,A14_add12_p3_to_add123,"add12,p3",add123,A14_add12_p3_to_add123_int8.tflite,A14_add12_p3_to_add123_int8_npu.tflite,A14_add12_p3_to_add123_int8_neutron.log,"previous CPU ADD123, now NPU"
+15,final_safe_nonadd,G05_add123_to_red,add123,red,G05_add123_to_red_int8.tflite,G05_add123_to_red_int8_npu.tflite,G05_add123_to_red_int8_neutron.log,final-safe NPU block/group
+16,final_safe_nonadd,seg16_red_to_s1dw,red,s1dw,seg16_red_to_s1dw_int8.tflite,seg16_red_to_s1dw_int8_npu.tflite,seg16_red_to_s1dw_int8_neutron.log,final-safe NPU block/group
+17,final_safe_nonadd,seg17_s1dw_to_s1,s1dw,s1,seg17_s1dw_to_s1_int8.tflite,seg17_s1dw_to_s1_int8_npu.tflite,seg17_s1dw_to_s1_int8_neutron.log,final-safe NPU block/group
+18,final_safe_nonadd,seg18_s1_to_o1,s1,o1,seg18_s1_to_o1_int8.tflite,seg18_s1_to_o1_int8_npu.tflite,seg18_s1_to_o1_int8_neutron.log,final-safe NPU block/group
+19,final_safe_nonadd,seg19_red_to_s2adw,red,s2adw,seg19_red_to_s2adw_int8.tflite,seg19_red_to_s2adw_int8_npu.tflite,seg19_red_to_s2adw_int8_neutron.log,final-safe NPU block/group
+20,final_safe_nonadd,seg20_s2adw_to_s2a,s2adw,s2a,seg20_s2adw_to_s2a_int8.tflite,seg20_s2adw_to_s2a_int8_npu.tflite,seg20_s2adw_to_s2a_int8_neutron.log,final-safe NPU block/group
+21,final_safe_nonadd,seg21_s2a_to_s2bdw,s2a,s2bdw,seg21_s2a_to_s2bdw_int8.tflite,seg21_s2a_to_s2bdw_int8_npu.tflite,seg21_s2a_to_s2bdw_int8_neutron.log,final-safe NPU block/group
+22,final_safe_nonadd,seg22_s2bdw_to_s2b,s2bdw,s2b,seg22_s2bdw_to_s2b_int8.tflite,seg22_s2bdw_to_s2b_int8_npu.tflite,seg22_s2bdw_to_s2b_int8_neutron.log,final-safe NPU block/group
+23,final_safe_nonadd,seg23_s2b_to_o2,s2b,o2,seg23_s2b_to_o2_int8.tflite,seg23_s2b_to_o2_int8_npu.tflite,seg23_s2b_to_o2_int8_neutron.log,final-safe NPU block/group
+24,add_previously_cpu,A31_o1_o2_to_sum12,"o1,o2",sum12,A31_o1_o2_to_sum12_int8.tflite,A31_o1_o2_to_sum12_int8_npu.tflite,A31_o1_o2_to_sum12_int8_neutron.log,"previous CPU SUM12, now NPU"
+25,final_safe_nonadd,seg24_red_to_s3adw,red,s3adw,seg24_red_to_s3adw_int8.tflite,seg24_red_to_s3adw_int8_npu.tflite,seg24_red_to_s3adw_int8_neutron.log,final-safe NPU block/group
+26,final_safe_nonadd,seg25_s3adw_to_s3a,s3adw,s3a,seg25_s3adw_to_s3a_int8.tflite,seg25_s3adw_to_s3a_int8_npu.tflite,seg25_s3adw_to_s3a_int8_neutron.log,final-safe NPU block/group
+27,final_safe_nonadd,seg26_s3a_to_s3bdw,s3a,s3bdw,seg26_s3a_to_s3bdw_int8.tflite,seg26_s3a_to_s3bdw_int8_npu.tflite,seg26_s3a_to_s3bdw_int8_neutron.log,final-safe NPU block/group
+28,final_safe_nonadd,seg27_s3bdw_to_s3b,s3bdw,s3b,seg27_s3bdw_to_s3b_int8.tflite,seg27_s3bdw_to_s3b_int8_npu.tflite,seg27_s3bdw_to_s3b_int8_neutron.log,final-safe NPU block/group
+29,final_safe_nonadd,seg28_s3b_to_s3cdw,s3b,s3cdw,seg28_s3b_to_s3cdw_int8.tflite,seg28_s3b_to_s3cdw_int8_npu.tflite,seg28_s3b_to_s3cdw_int8_neutron.log,final-safe NPU block/group
+30,final_safe_nonadd,seg29_s3cdw_to_s3c,s3cdw,s3c,seg29_s3cdw_to_s3c_int8.tflite,seg29_s3cdw_to_s3c_int8_npu.tflite,seg29_s3cdw_to_s3c_int8_neutron.log,final-safe NPU block/group
+31,final_safe_nonadd,seg30_s3c_to_o3,s3c,o3,seg30_s3c_to_o3_int8.tflite,seg30_s3c_to_o3_int8_npu.tflite,seg30_s3c_to_o3_int8_neutron.log,final-safe NPU block/group
+32,add_previously_cpu,A32_sum12_o3_to_sum123,"sum12,o3",sum123,A32_sum12_o3_to_sum123_int8.tflite,A32_sum12_o3_to_sum123_int8_npu.tflite,A32_sum12_o3_to_sum123_int8_neutron.log,"previous CPU SUM123, now NPU"
+33,add_previously_cpu,A33_red_sum123_to_sppadd,"red,sum123",sppadd,A33_red_sum123_to_sppadd_int8.tflite,A33_red_sum123_to_sppadd_int8_npu.tflite,A33_red_sum123_to_sppadd_int8_neutron.log,"previous CPU SPPADD, now NPU"
+34,final_safe_nonadd,G09_sppadd_to_out,sppadd,out,G09_sppadd_to_out_int8.tflite,G09_sppadd_to_out_int8_npu.tflite,G09_sppadd_to_out_int8_neutron.log,final-safe NPU block/group

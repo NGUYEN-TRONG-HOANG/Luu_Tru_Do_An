@@ -1,0 +1,48 @@
+Converting model with the following options:
+  Input  = C:\Users\nth25\Downloads\all_npu_suffix_35_neutron_pack\seg19_red_to_s2adw_int8.tflite
+  Output = C:\Users\nth25\Downloads\all_npu_suffix_35_neutron_pack\seg19_red_to_s2adw_int8_npu.tflite
+  Target = mcxn94x
+========================================================================================================================
+Statistics for NeutronGraph "subgraph_002":
+  Operators:
+    Number of Neutron operators = 1
+    Number of builtin operators = 2
+  Memory:
+    Inputs        = 23,040 (bytes)
+    Microcode     = 264 (bytes)
+    Weights       = 2,664 (bytes)
+    Kernels       = 0 (bytes)
+    Outputs       = 23,040 (bytes)
+    Scratch       = 0 (bytes) (Allocation efficiency: 0)
+    Total data    = 46,080 (bytes) (Inputs + Outputs + Scratch)
+    Total weights = 2,928 (bytes) (Microcode + Weights + Kernels)
+    Total size    = 49,008 (bytes) (All)
+  Latency:
+    Cycle estimation   = 163,869 (cycles)
+    Latency estimation = inf (ms) (@ 0.000 MHz)
+========================================================================================================================
+Overall statistics for graph "main":
+  Operators:
+    Number of operators after import    = 1
+    Number of operators after optimize  = 2
+    Number of operators after extract   = 1
+      Number of Neutron graphs          = 1
+      Number of operators total         = 2
+      Number of operators converted     = 2
+      Number of operators NOT converted = 0
+    Operator conversion ratio           = 2 / 2 = 1
+    Operators converted                 = 0,1,
+  Memory:
+    Total data    = 46,080 (bytes) (Inputs + Outputs + Intermediate Variable Tensors)
+    Total weights = 2,960 (bytes) (Weights)
+    Total size    = 49,040 (bytes) (All)
+  Latency:
+    Cycle estimation   = 163,869 (cycles) (NPU only)
+    Latency estimation = inf (ms) (@ 0.000 MHz) (NPU only)
+========================================================================================================================
+Conversion time:
+  Optimization = 0.0018876 (seconds)
+  Extraction   = 0.0008473 (seconds)
+  Generation   = 0.0021596 (seconds)
+  Total        = 0.0048945 (seconds)
+========================================================================================================================

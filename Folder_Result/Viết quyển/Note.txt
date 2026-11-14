@@ -1,0 +1,24 @@
+==> Thông báo với thầy cô phản biện về tên đề tài.
+
+Tái cấu trúc lại: (chỉ khoảng 60 trang cả quyển)
+Chương 1: Gộp lại với chương 2. (ngoài giới thiệu mục đích là đặt vấn đề, bối cảnh (2 phần là xu hướng trí tuệ nhân tạo tại biện <cần làm rõ ứng dụng, dẫn chưng, nghiên cứu liên quan> + những nghiên cứu, cách tiếp cận giải quyết bài toán đó như nào) => ưu điểm, nhược điểm từ đó suy ra khoảng trống. Từ đó suy ra được giải pháp tối ưu. Giới hạn của đề tài, giới hạn trong ứng dụng. Các phương pháp, cách tiếp cận hiện có và tổng quan. Cách viết cần trình bày trọng tâm, rút gọn lại. (cần <10 trang)
+
+Chương 2. Cơ sở lý thuyết tập trung vào những nội dung mình làm thôi (không được quá chung chung).
+- Lý thuyết cho cấu trúc mô hình CNN là gì? ... (cần 10-12 trang)
+
+Chương 3. Đề xuất giải pháp (mô tả cách thực thi) (cần đi thẳng vào vấn đề, đứng từ góc độ đã có kết quả. Báo cáo dạng tổng kết)
+- Thiết kế hệ thống.
+- ... 
+
+Chương 4. Trình bày kết quả thực hiện chương 3 
+
+=> Cần có bennsmaks để đánh giá. (tiêu trí để đánh giá)
+
+Chương 5. Kết luận và định hướng phát triển.
+
+
+Slide 10-12 phút . Tối đa tất cả từ 15-20 slides.
+=> Kết hợp kênh hình và kênh chứ (bảng biểu, mô hình sẽ có ưu điểm hơn so với mô tả)
+
+
+
